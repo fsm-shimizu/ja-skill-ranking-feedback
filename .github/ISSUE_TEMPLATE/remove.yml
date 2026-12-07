@@ -1,0 +1,33 @@
+name: 掲載をやめたい
+description: 日本語スキル ランキングから、自分のスキルの掲載を外してほしいとき
+title: "掲載をやめたい: "
+labels: ["掲載をやめたい"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        受け付けたら掲載を外します。毎日の収集でも戻りません。
+        連絡先や個人の情報は書かないでください。対象が分かれば足ります。
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 外す範囲
+      options:
+        - 持ち主の名前（その人のスキルをすべて）
+        - リポジトリ（そのリポジトリのスキルをすべて）
+        - スキル 1 つ
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: 対象
+      description: 持ち主の名前、`owner/repo`、またはランキングのページのリンク
+      placeholder: owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 補足（任意）
+      description: 書き添えることがあれば

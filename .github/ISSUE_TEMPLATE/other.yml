@@ -1,0 +1,16 @@
+name: 内容が違う・そのほか
+description: 掲載の内容の誤り、日本の印の誤り、ページの不具合の知らせ
+title: ""
+labels: ["知らせ"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        連絡先や個人の情報は書かないでください。
+  - type: textarea
+    id: body
+    attributes:
+      label: 内容
+      description: 気づいたこと。対象のスキルやページのリンクがあれば添えてください
+    validations:
+      required: true
